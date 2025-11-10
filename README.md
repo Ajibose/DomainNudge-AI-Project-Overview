@@ -10,7 +10,7 @@ DomaiNudge is a **fully functional, hosted AI platform** that generates unique b
 
 * **My Role:** Backend & AI Developer (Powering the live React frontend)
 * **Status:** Live Hosted Platform (Private Backend Repository)
-**Live Demo:** **[https://domainudge.com/](https://domainudge.com/)**
+* **Live Demo:** **[https://domainudge.com/](https://domainudge.com/)**
 ---
 
 ## The Problem to Solve
